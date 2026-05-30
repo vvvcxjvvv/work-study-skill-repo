@@ -1,0 +1,27 @@
+# Changelog
+
+## [2.1.0] - 2026-05-30
+
+### Changed
+- **SKILL.md 格式对齐 agentskills.io 开放标准**：`version`/`status`/`category`/`tags`/`triggers` 移入 `metadata` 子字段
+- 新增 `compatibility` 字段，声明跨工具兼容性
+- `description` 现在包含触发关键词，用于 Agent 自动匹配发现
+
+### Added
+- `scripts/setup.sh` — 一键将技能集成到 Codex / WorkBuddy
+- AGENTS.md 补充渐进式加载和集成说明
+
+### Removed
+- 非标准顶层 frontmatter 字段（`version`/`status`/`category`/`tags`/`triggers`/`related_skills`）
+
+## [2.0.0] - 2026-05-30
+
+### Changed
+- 大幅精简：从过度工程化改为极简通用设计
+- CLAUDE.md → AGENTS.md（跨工具通用）
+- 删除工具特定配置、过度文档、共享资源目录
+
+## [1.0.0] - 2026-05-30
+
+### Added
+- 初始仓库骨架和 hello-world 演示技能
